@@ -3,3 +3,4 @@ for i in range(10):
 
 def greet():
     return "Hello"
+print(greet())
