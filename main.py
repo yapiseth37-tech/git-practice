@@ -17,3 +17,5 @@ def calculator(num1, operator, num2):
             return "Cannot be divisible"
         return num1 + num2
     return "Invalid Operator!"
+
+print("Learning Git reset!")
